@@ -1,5 +1,5 @@
 # HoYoverse
-AND,((IP-ASN,45102), (PROTOCOL,UDP))
+AND,((IP-ASN,45102),(PROTOCOL,UDP),(GEOIP,JP))
 
 # Operation Lovecraft
 AND,((IP-ASN,32590), (PROTOCOL,UDP))
