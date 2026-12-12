@@ -1,0 +1,2 @@
+AND,((DOMAIN,zz12.yirujs.com),(DST-PORT,443),(NETWORK,TCP))
+AND,((DOMAIN,zz13.yirujs.com),(DST-PORT,443),(NETWORK,TCP))
