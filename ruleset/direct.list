@@ -1,6 +1,3 @@
-# 本地/局域网地址
-SRC-IP-CIDR,192.168.2.95/32
-
 # 域名
 DOMAIN-SUFFIX,bochk.com
 DOMAIN-SUFFIX,wise.com
