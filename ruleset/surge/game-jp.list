@@ -4,3 +4,7 @@ AND,((IP-ASN,45102),(PROTOCOL,UDP),(GEOIP,JP))
 # Operation Lovecraft
 AND,((IP-ASN,32590), (PROTOCOL,UDP))
 DOMAIN-SUFFIX,projecthelius.com
+
+# Silver Palace
+DOMAIN-SUFFIX,silverpalacegame.com
+DOMAIN-SUFFIX,elementagames.com
