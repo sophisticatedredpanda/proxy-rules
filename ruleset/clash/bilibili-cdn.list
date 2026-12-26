@@ -1,2 +1,5 @@
 AND,((DOMAIN,zz12.yirujs.com),(DST-PORT,443),(NETWORK,TCP))
 AND,((DOMAIN,zz13.yirujs.com),(DST-PORT,443),(NETWORK,TCP))
+AND,((DOMAIN-SUFFIX,bilivideo.com),(NETWORK,TCP))
+AND,((DOMAIN-SUFFIX,bilivideo.cn),(NETWORK,TCP))
+AND,((DOMAIN-SUFFIX,mountaintoys.cn),(NETWORK,TCP))
